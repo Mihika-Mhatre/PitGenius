@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local databases, user records, and downloaded FastF1 cache
+data/*.db
+data/*.sqlite
+data/users.json
+data/raw/
+
+# Generated outputs and trained model artifacts
+models/
+exports/
